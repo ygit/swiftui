@@ -259,3 +259,5 @@
 49. 💻 [CineNotch](https://github.com/NikOneZ1/cinenotch) - Native macOS app that docks Safari and Chrome Picture in Picture into the MacBook notch, built with SwiftUI. GPL-3.0.
 
 50. 💻 [Veil](https://github.com/Yvsleyen00941/Veil) - Focus app for macOS that freezes the whole screen over, except the one or two apps you're working in. SwiftUI menu with Liquid Glass.
+
+51. 💻 [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - Native macOS menu bar app and WidgetKit desktop widgets showing used and free space of every disk as rings, bars or numbers, built with SwiftUI. MIT.
