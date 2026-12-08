@@ -261,3 +261,5 @@
 50. 💻 [Veil](https://github.com/Yvsleyen00941/Veil) - Focus app for macOS that freezes the whole screen over, except the one or two apps you're working in. SwiftUI menu with Liquid Glass.
 
 51. 💻 [iOS Marketing Capture](https://github.com/ParthJadhav/ios-marketing-capture) - A coding agent skill for capturing localized SwiftUI screens in the iOS Simulator with debug-only navigation and sample data.
+
+52. 💻 [Fader](https://github.com/pantafive/fader) - Menu bar audio mixer for macOS that switches outputs, connects Bluetooth headphones, sets volume and output per app and plays to several devices at once. Swift 6 and SwiftUI.
