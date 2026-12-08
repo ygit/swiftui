@@ -259,3 +259,5 @@
 49. 💻 [CineNotch](https://github.com/NikOneZ1/cinenotch) - Native macOS app that docks Safari and Chrome Picture in Picture into the MacBook notch, built with SwiftUI. GPL-3.0.
 
 50. 💻 [Veil](https://github.com/Yvsleyen00941/Veil) - Focus app for macOS that freezes the whole screen over, except the one or two apps you're working in. SwiftUI menu with Liquid Glass.
+
+51. 💻 [Plainsay](https://github.com/conrader/plainsay) - Native macOS menu bar dictation app built with SwiftUI and AppKit for Apple silicon Macs (macOS 14+), running on-device speech-to-text via WhisperKit or NVIDIA Parakeet v3 (FluidAudio) with optional hosted Cloud polishing. MIT.
