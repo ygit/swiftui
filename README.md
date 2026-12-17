@@ -259,3 +259,5 @@
 49. 💻 [CineNotch](https://github.com/NikOneZ1/cinenotch) - Native macOS app that docks Safari and Chrome Picture in Picture into the MacBook notch, built with SwiftUI. GPL-3.0.
 
 50. 💻 [Veil](https://github.com/Yvsleyen00941/Veil) - Focus app for macOS that freezes the whole screen over, except the one or two apps you're working in. SwiftUI menu with Liquid Glass.
+
+51. 💻 [iOS Marketing Capture](https://github.com/ParthJadhav/ios-marketing-capture) - A coding agent skill for capturing localized SwiftUI screens in the iOS Simulator with debug-only navigation and sample data.
