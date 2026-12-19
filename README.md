@@ -263,3 +263,5 @@
 51. 💻 [iOS Marketing Capture](https://github.com/ParthJadhav/ios-marketing-capture) - A coding agent skill for capturing localized SwiftUI screens in the iOS Simulator with debug-only navigation and sample data.
 
 52. 💻 [Fader](https://github.com/pantafive/fader) - Menu bar audio mixer for macOS that switches outputs, connects Bluetooth headphones, sets volume and output per app and plays to several devices at once. Swift 6 and SwiftUI.
+
+53. 💻 [Stringers](https://github.com/komako-workshop/stringers) - Open-source AI Skill & CLI for indie SwiftUI/iOS builders: 300+ curated UI design systems (`DESIGN.md`), 100 on-device 60fps SwiftUI animations with source code, 166 real iPhone paywall/onboarding flows, and a 26-rule offline App Store rejection preflight scanner. MIT.
