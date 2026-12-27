@@ -265,3 +265,5 @@
 52. 💻 [Fader](https://github.com/pantafive/fader) - Menu bar audio mixer for macOS that switches outputs, connects Bluetooth headphones, sets volume and output per app and plays to several devices at once. Swift 6 and SwiftUI.
 
 53. 💻 [Stringers](https://github.com/komako-workshop/stringers) - Open-source AI Skill & CLI for indie SwiftUI/iOS builders: 300+ curated UI design systems (`DESIGN.md`), 100 on-device 60fps SwiftUI animations with source code, 166 real iPhone paywall/onboarding flows, and a 26-rule offline App Store rejection preflight scanner. MIT.
+
+54. 💻 [Petunia](https://github.com/TuguiDragos/Petunia) - Unofficial YouTube Music player for macOS with synced lyrics and video, in a window that takes the colors of whatever is playing. Built with Swift 6 and SwiftUI on a WebKit `WebPage`. Apple silicon only; GPL-3.0.
