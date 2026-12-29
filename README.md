@@ -265,3 +265,5 @@
 52. 💻 [Fader](https://github.com/pantafive/fader) - Menu bar audio mixer for macOS that switches outputs, connects Bluetooth headphones, sets volume and output per app and plays to several devices at once. Swift 6 and SwiftUI.
 
 53. 💻 [Stringers](https://github.com/komako-workshop/stringers) - Open-source AI Skill & CLI for indie SwiftUI/iOS builders: 300+ curated UI design systems (`DESIGN.md`), 100 on-device 60fps SwiftUI animations with source code, 166 real iPhone paywall/onboarding flows, and a 26-rule offline App Store rejection preflight scanner. MIT.
+
+54. 💻 [iOS Build Template](https://github.com/Meridian-15/ios-build-template) - Minimal SwiftUI iOS app template with a GitHub Actions workflow that runs simulator tests, handles CI keychain signing without `errSecInternalComponent`, and uploads to TestFlight with no Fastlane or Ruby. MIT.
