@@ -265,3 +265,5 @@
 52. 💻 [Fader](https://github.com/pantafive/fader) - Menu bar audio mixer for macOS that switches outputs, connects Bluetooth headphones, sets volume and output per app and plays to several devices at once. Swift 6 and SwiftUI.
 
 53. 💻 [Stringers](https://github.com/komako-workshop/stringers) - Open-source AI Skill & CLI for indie SwiftUI/iOS builders: 300+ curated UI design systems (`DESIGN.md`), 100 on-device 60fps SwiftUI animations with source code, 166 real iPhone paywall/onboarding flows, and a 26-rule offline App Store rejection preflight scanner. MIT.
+
+54. 💻 [DailyVox](https://github.com/intrepidkarthi/dailyvox) - Voice journal for iPhone and iPad built with SwiftUI: you talk and the phone writes the entry down, with on-device transcription, no account and no server. Also on Android. App code MIT; the Twin engine is proprietary.
